@@ -69,12 +69,12 @@ ok(ce.items.length === 195, 'CE items = 195', String(ce.items.length));
     'v44: app loads lesson.json and renders the question guide, per-document notes and verdict');
 }
 ok(ce.strategies.length === 8, 'CE strategies = 8');
-ok(co.items.length === 193, 'CO items = 193', String(co.items.length));
+ok(co.items.length === 213, 'CO items = 213', String(co.items.length));
 const scored = co.items.filter(i => i.scored), unscored = co.items.filter(i => !i.scored);
-ok(scored.length === 186, 'CO scored = 186', String(scored.length));
+ok(scored.length === 206, 'CO scored = 206', String(scored.length));
 ok(unscored.length === 7, 'CO unscored = 7', String(unscored.length));
 ok(unscored.every(i => i.set.includes('CO-A 세트 2')), 'unscored are all CO-A 세트 2');
-ok(co.items.filter(i => i.stt).length === 70, 'STT mock-B/C/D items = 70');
+ok(co.items.filter(i => i.stt).length === 90, 'STT mock items = 90');
 const covocabCount = co.vocab.reduce((a, s) => a + s.words.length, 0);
 ok(covocabCount === 184, 'CO vocab = 184', String(covocabCount));
 ok(ee.prep.length === 10, 'EE drills = 10');
@@ -93,7 +93,7 @@ for (const p of eo.posters) checkAsset(p.image);
 ok(missingAssets.length === 0, 'all referenced audio/image assets exist', missingAssets.slice(0, 5).join(', '));
 const coAudioFiles = new Set();
 for (const it of co.items) if (it.audio) coAudioFiles.add(it.audio);
-ok(coAudioFiles.size === 151, 'distinct CO audio files = 151', String(coAudioFiles.size));
+ok(coAudioFiles.size === 171, 'distinct CO audio files = 171', String(coAudioFiles.size));
 
 // ---------- answer validity ----------
 let badAnswers = [];
@@ -135,7 +135,7 @@ ok(optProblems.length === 0, 'option_ko covers all text-option items', optProble
 
 // ---------- TTS wiring ----------
 const ttsEntries = Object.keys(ttsMap).length;
-ok(ttsEntries >= 2600 && ttsEntries <= 3100, 'TTS manifest entries ≈ 2,750', String(ttsEntries));
+ok(ttsEntries >= 2600 && ttsEntries <= 3200, 'TTS manifest entries ≈ 2,750', String(ttsEntries));
 let ttsMissing = [];
 for (const [t, f] of Object.entries(ttsMap)) {
   if (!fs.existsSync(path.join(ROOT, 'assets/tts', f))) ttsMissing.push(f);
@@ -215,8 +215,8 @@ for (const rel of ['icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touc
 const sw = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
 const readme = fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8');
 ok(sw.includes('fetch'), 'sw has fetch handler');
-ok(indexHtml.includes('app.js?v=44') && indexHtml.includes('styles.css?v=44'), 'shell assets are cache-busted (?v=34) so phones pick up fixes');
-ok(sw.includes("tef-trainer-v44"), 'sw cache bumped to tef-trainer-v44');
+ok(indexHtml.includes('app.js?v=45') && indexHtml.includes('styles.css?v=45'), 'shell assets are cache-busted (?v=34) so phones pick up fixes');
+ok(sw.includes("tef-trainer-v45"), 'sw cache bumped to tef-trainer-v45');
 ok(appJs.includes('data-pseek') && appJs.includes('player-progress') && appJs.includes('data-pt-dur'), 'v38: custom player chrome (seek bar + time labels)');
 ok(appJs.includes('ICO_SPEAK') && !appJs.includes('>🔊</button>') && indexHtml.includes('nav-ic') && indexHtml.includes('splash'), 'v38: SVG icon set (speak, bottom nav) + splash boot screen');
 ok(sw.includes("url.origin !== self.location.origin") && sw.includes("req.mode === 'navigate'"), 'v40: SW leaves cross-origin requests (translation popup audio) untouched and never answers non-navigation requests with index.html');
@@ -225,8 +225,8 @@ ok(appJs.includes('data-stype-result') && appJs.includes('Update in place'), 'se
 ok(appJs.includes("addEventListener('popstate'") && appJs.includes('history.pushState') && appJs.includes('history.back()'), 'system back button walks in-app history instead of closing the app (v16)');
 ok(indexHtml.includes('controllerchange') && indexHtml.includes('reg.update()'), 'service worker auto-update: checks on resume and reloads when a new version takes over (v17)');
 ok(appJs.includes('speechSynthesis.speaking || speechSynthesis.pending') && appJs.includes('setTimeout') && !appJs.includes("new Audio('assets"), 'pronunciation: no cancel+speak in same tick (one-tap-late synth bug), shared audio element reused (v18)');
-ok(appJs.includes('(버전 44)') && indexHtml.includes('app.js?v=44') && sw.includes("tef-trainer-v44"), 'version markers in sync: home label, shell query, SW cache all say 20');
-ok(readme.includes('현재 버전 44') && readme.includes('](https://sidebatch.github.io/tef-trainer/)') && readme.includes('](https://muse.ai/s/tef-2-xzxs5xxpkqxwxrin)'), 'README shows current version and both app links as clickable links');
+ok(appJs.includes('(버전 45)') && indexHtml.includes('app.js?v=45') && sw.includes("tef-trainer-v45"), 'version markers in sync: home label, shell query, SW cache all say 20');
+ok(readme.includes('현재 버전 45') && readme.includes('](https://sidebatch.github.io/tef-trainer/)') && readme.includes('](https://muse.ai/s/tef-2-xzxs5xxpkqxwxrin)'), 'README shows current version and both app links as clickable links');
 ok(appJs.includes(':stype') && appJs.includes(':task') && appJs.includes('eo:cat'), 'QA: 문장 타이핑·EE 원문·EO 카테고리 details도 열림 상태를 유지한다');
 ok(appJs.includes('ui.sentInput[ta.dataset.stypeInput]'), 'QA: 문장 타이핑 입력이 입력 즉시 저장돼 render에도 지워지지 않는다');
 ok(appJs.includes('function go(tab, view, param, pushStack) {\n  stopSpeak();') && appJs.includes('function back() {\n  stopSpeak();'), 'QA: 화면을 이동하면 TTS·딕테이션 반복이 정지한다');
@@ -395,7 +395,7 @@ for (const rel of coAudioFiles) {
   else if (st.channels !== 2) encProblems.push(rel + ':ch=' + st.channels);
   else if (Math.abs(parseInt(p.format.bit_rate) / 1000 - 128) > 8) encProblems.push(rel + ':br=' + p.format.bit_rate);
 }
-ok(encProblems.length === 0, 'all 151 CO MP3s are standard MP3 (CBR128/44.1k/stereo/no ID3)', encProblems.slice(0, 5).join(', '));
+ok(encProblems.length === 0, 'all 171 CO MP3s are standard MP3 (CBR128/44.1k/stereo/no ID3)', encProblems.slice(0, 5).join(', '));
 
 // ---------- audio loudness: TTS sample ----------
 function loudness(abs) {

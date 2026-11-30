@@ -6564,6 +6564,676 @@
    "trans": "저에게 재택근무는 덜 효율적이에요. 사무실의 체계적인 환경과 동료들과의 직접적인 소통 덕분에 더 생산적으로 일하고 더 잘 협업할 수 있거든요.",
    "transcript": "Je trouve le télétravail moins efficace pour moi, car l'environnement structuré du bureau et les interactions directes avec mes collègues me permettent d'être plus productif et de mieux collaborer.",
    "uncertain": false
+  },
+  {
+   "answer": 0,
+   "audio": "assets/co/mock6/CO-6-01.mp3",
+   "expl": "강아지가 숨쉬기 힘들어하고 지쳐 있어서, 수의사가 폐를 진찰하겠다고 해요. 테이블 위에서 청진기로 진찰하는 Dessin 1이에요.",
+   "id": "CO-M6-01",
+   "image": "assets/img/co6-1.jpg",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요. 오디오 앞부분의 안내 낭독은 잘라 냈어요.",
+   "options": [
+    "Dessin 1",
+    "Dessin 2",
+    "Dessin 3",
+    "Dessin 4"
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Mon chien a l'air malade.",
+     "ko": "제 개가 아파 보여요."
+    },
+    {
+     "fr": "Il a du mal à respirer.",
+     "ko": "숨쉬기를 힘들어해요."
+    },
+    {
+     "fr": "Il est aussi très fatigué et ne mange presque plus depuis hier.",
+     "ko": "게다가 아주 지쳐 있고 어제부터 거의 먹지를 않아요."
+    },
+    {
+     "fr": "D'accord.",
+     "ko": "알겠습니다."
+    },
+    {
+     "fr": "Nous allons le prendre en charge tout de suite.",
+     "ko": "바로 진료를 시작하겠습니다."
+    },
+    {
+     "fr": "Je vais examiner ses poumons et voir s'il présente d'autres symptômes.",
+     "ko": "폐를 검사하고 다른 증상이 있는지 확인할게요."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "Vous allez entendre des conversations entre deux personnes. Indiquez à quel dessin correspond chaque conversation.",
+   "stt": true,
+   "trans": "제 개가 아파 보여요. 숨쉬기를 힘들어해요. 게다가 아주 지쳐 있고 어제부터 거의 먹지를 않아요. 알겠습니다. 바로 진료를 시작하겠습니다. 폐를 검사하고 다른 증상이 있는지 확인할게요.",
+   "transcript": "Mon chien a l'air malade. Il a du mal à respirer. Il est aussi très fatigué et ne mange presque plus depuis hier. D'accord. Nous allons le prendre en charge tout de suite. Je vais examiner ses poumons et voir s'il présente d'autres symptômes.",
+   "uncertain": false
+  },
+  {
+   "answer": 1,
+   "audio": "assets/co/mock6/CO-6-02.mp3",
+   "expl": "안경이 안 맞아서 시력 검사를 하고 교정을 조정하겠다는 대화예요. 검안 장비로 눈을 검사하는 Dessin 2예요.",
+   "id": "CO-M6-02",
+   "image": "assets/img/co6-2.jpg",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Dessin 1",
+    "Dessin 2",
+    "Dessin 3",
+    "Dessin 4"
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Depuis quelques semaines, j'ai des maux de tête en fin de journée.",
+     "ko": "몇 주 전부터 하루가 끝날 무렵이면 두통이 있어요."
+    },
+    {
+     "fr": "Je pense que mes lunettes ne sont plus adaptées, ma vision devient floue, surtout pour lire.",
+     "ko": "안경이 더 이상 맞지 않는 것 같아요. 시야가 흐려지는데, 특히 읽을 때 그래요."
+    },
+    {
+     "fr": "D'accord, nous allons faire un contrôle visuel complet.",
+     "ko": "알겠습니다, 시력 검사를 전체적으로 해보겠습니다."
+    },
+    {
+     "fr": "Si nécessaire, nous ajusterons la correction.",
+     "ko": "필요하면 도수를 조정하겠습니다."
+    },
+    {
+     "fr": "Cela arrive souvent après quelques années, surtout si vous travaillez sur écran.",
+     "ko": "몇 년 지나면 자주 있는 일이에요, 특히 화면으로 작업하시면요."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "Indiquez à quel dessin correspond chaque conversation.",
+   "stt": true,
+   "trans": "몇 주 전부터 하루가 끝날 무렵이면 두통이 있어요. 안경이 더 이상 맞지 않는 것 같아요. 시야가 흐려지는데, 특히 읽을 때 그래요. 알겠습니다, 시력 검사를 전체적으로 해보겠습니다. 필요하면 도수를 조정하겠습니다. 몇 년 지나면 자주 있는 일이에요, 특히 화면으로 작업하시면요.",
+   "transcript": "Depuis quelques semaines, j'ai des maux de tête en fin de journée. Je pense que mes lunettes ne sont plus adaptées, ma vision devient floue, surtout pour lire. D'accord, nous allons faire un contrôle visuel complet. Si nécessaire, nous ajusterons la correction. Cela arrive souvent après quelques années, surtout si vous travaillez sur écran.",
+   "uncertain": false
+  },
+  {
+   "answer": 2,
+   "audio": "assets/co/mock6/CO-6-03.mp3",
+   "expl": "직원이 손님에게 밀가루가 옮겨진 자리를 안내하고 함께 가 주겠다는 장면이라 Dessin 3이에요. 밀가루 자체를 그린 2·4번은 단어 함정이에요.",
+   "id": "CO-M6-03",
+   "image": "assets/img/co6-3.jpg",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Dessin 1",
+    "Dessin 2",
+    "Dessin 3",
+    "Dessin 4"
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Excusez-moi, je cherche la farine complète bio.",
+     "ko": "실례합니다, 유기농 통밀가루를 찾고 있어요."
+    },
+    {
+     "fr": "Je ne la trouve pas dans le rayon habituel, seulement la farine blanche classique et la semoule.",
+     "ko": "평소 있던 코너에서는 안 보이네요. 일반 백밀가루랑 세몰리나만 있어요."
+    },
+    {
+     "fr": "Elle a été déplacée temporairement à côté des produits sans gluten, juste en face du rayon confiture.",
+     "ko": "그 제품은 임시로 글루텐 프리 제품 옆으로 옮겨졌어요. 잼 코너 바로 맞은편이에요."
+    },
+    {
+     "fr": "Je peux vous y accompagner si vous voulez.",
+     "ko": "원하시면 거기까지 안내해 드릴게요."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "Indiquez à quel dessin correspond chaque conversation.",
+   "stt": true,
+   "trans": "실례합니다, 유기농 통밀가루를 찾고 있어요. 평소 있던 코너에서는 안 보이네요. 일반 백밀가루랑 세몰리나만 있어요. 그 제품은 임시로 글루텐 프리 제품 옆으로 옮겨졌어요. 잼 코너 바로 맞은편이에요. 원하시면 거기까지 안내해 드릴게요.",
+   "transcript": "Excusez-moi, je cherche la farine complète bio. Je ne la trouve pas dans le rayon habituel, seulement la farine blanche classique et la semoule. Elle a été déplacée temporairement à côté des produits sans gluten, juste en face du rayon confiture. Je peux vous y accompagner si vous voulez.",
+   "uncertain": false
+  },
+  {
+   "answer": 3,
+   "audio": "assets/co/mock6/CO-6-04.mp3",
+   "expl": "부서장들과 예산 관리를 논의하는 회의 상황이라, 여러 명이 모인 회의 장면 Dessin 4예요.",
+   "id": "CO-M6-04",
+   "image": "assets/img/co6-4.jpg",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Dessin 1",
+    "Dessin 2",
+    "Dessin 3",
+    "Dessin 4"
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Ce trimestre, on doit vraiment améliorer notre suivi budgétaire.",
+     "ko": "이번 분기에는 예산 관리를 정말로 개선해야 해요."
+    },
+    {
+     "fr": "Les écarts entre prévisionnel et réalisé sont encore trop importants.",
+     "ko": "예산과 실적 사이의 차이가 아직 너무 커요."
+    },
+    {
+     "fr": "On pourrait faire une revue mensuelle avec chaque chef de département pour ajuster en temps réel.",
+     "ko": "각 부서장과 매달 점검 회의를 해서 실시간으로 조정할 수 있을 거예요."
+    },
+    {
+     "fr": "Ça éviterait les mauvaises surprises.",
+     "ko": "그러면 예상 못 한 문제를 피할 수 있겠죠."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "Indiquez à quel dessin correspond chaque conversation.",
+   "stt": true,
+   "trans": "이번 분기에는 예산 관리를 정말로 개선해야 해요. 예산과 실적 사이의 차이가 아직 너무 커요. 각 부서장과 매달 점검 회의를 해서 실시간으로 조정할 수 있을 거예요. 그러면 예상 못 한 문제를 피할 수 있겠죠.",
+   "transcript": "Ce trimestre, on doit vraiment améliorer notre suivi budgétaire. Les écarts entre prévisionnel et réalisé sont encore trop importants. On pourrait faire une revue mensuelle avec chaque chef de département pour ajuster en temps réel. Ça éviterait les mauvaises surprises.",
+   "uncertain": false
+  },
+  {
+   "answer": 3,
+   "audio": "assets/co/mock6/CO-6-05.mp3",
+   "expl": "안내의 첫머리가 \"유연한 투자 솔루션으로 포트폴리오 수익을 최대화한다\"예요. 나머지 보기는 안내 뒷부분의 표현만 떼어 온 거예요.",
+   "id": "CO-M6-05",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요. 오디오 앞부분의 안내 낭독은 잘라 냈어요.",
+   "options": [
+    "La gestion dynamique des risques à travers des modèles économiques avancés.",
+    "Une offre d'investissement avec une gestion du portefeuille adaptée.",
+    "La maximisation des rendements d'un portefeuille avec des solutions de risque.",
+    "Une solution d'investissement flexible pour maximiser les rendements."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Nous vous proposons une solution d'investissement flexible, permettant de maximiser le rendement de votre portefeuille, tout en réduisant les risques grâce à une gestion dynamique basée sur des modèles économiques avancés.",
+     "ko": "유연한 투자 솔루션을 제안합니다. 포트폴리오 수익을 극대화할 수 있게 해주며, 앞선 경제 모델에 기반한 역동적인 운용 덕분에 위험을 줄여줍니다."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "Ce message concerne : (Annonce 1)",
+   "stt": true,
+   "trans": "유연한 투자 솔루션을 제안합니다. 포트폴리오 수익을 극대화할 수 있게 해주며, 앞선 경제 모델에 기반한 역동적인 운용 덕분에 위험을 줄여줍니다.",
+   "transcript": "Nous vous proposons une solution d'investissement flexible, permettant de maximiser le rendement de votre portefeuille, tout en réduisant les risques grâce à une gestion dynamique basée sur des modèles économiques avancés.",
+   "uncertain": false
+  },
+  {
+   "answer": 1,
+   "audio": "assets/co/mock6/CO-6-06.mp3",
+   "expl": "첫머리가 \"교육 경로의 강력한 개인 맞춤\"이라 B예요. 모듈·실시간 평가는 뒤에 딸린 요소예요.",
+   "id": "CO-M6-06",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "L'optimisation de la progression des étudiants via des modules interactifs.",
+    "La personnalisation des parcours éducatifs sur la plateforme d'e-learning.",
+    "Une plateforme d'e-learning avec des évaluations en temps réel.",
+    "L'adaptation des cours en fonction des besoins des étudiants sur une plateforme en ligne."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Notre plateforme D-Learning permet une personnalisation poussée des parcours éducatifs, avec des modules interactifs et des évaluations en temps réel, afin d'assurer une progression optimale des étudiants tout au long de leur formation.",
+     "ko": "저희 D-Learning 플랫폼은 학습 경로를 깊이 있게 맞춤 설정할 수 있게 해주며, 상호작용 모듈과 실시간 평가를 통해 교육 전 과정에서 학생들의 최적의 진도를 보장합니다."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "Ce message concerne : (Annonce 2)",
+   "stt": true,
+   "trans": "저희 D-Learning 플랫폼은 학습 경로를 깊이 있게 맞춤 설정할 수 있게 해주며, 상호작용 모듈과 실시간 평가를 통해 교육 전 과정에서 학생들의 최적의 진도를 보장합니다.",
+   "transcript": "Notre plateforme D-Learning permet une personnalisation poussée des parcours éducatifs, avec des modules interactifs et des évaluations en temps réel, afin d'assurer une progression optimale des étudiants tout au long de leur formation.",
+   "uncertain": false
+  },
+  {
+   "answer": 1,
+   "audio": "assets/co/mock6/CO-6-07.mp3",
+   "expl": "짐을 감시 없이 방치하지 말라는 안내, 즉 승객이 자기 짐을 지켜봐야 한다는 내용이에요.",
+   "id": "CO-M6-07",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "La procédure en cas de bagage abandonné.",
+    "La surveillance des bagages par les passagers.",
+    "La sécurité des passagers dans l'aéroport.",
+    "Les restrictions sur les objets dans les zones publiques."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Nous vous rappelons que pour votre sécurité et le bon déroulement de vos voyages, il est strictement interdit de laisser vos bagages sans surveillance dans les zones publiques de l'aéroport.",
+     "ko": "여러분의 안전과 원활한 여행을 위해, 공항 공공구역에 수하물을 방치하는 것은 엄격히 금지되어 있음을 알려드립니다."
+    },
+    {
+     "fr": "Si vous apercevez un objet abandonné, merci de prévenir immédiatement un membre du personnel de sécurité.",
+     "ko": "버려진 물건을 보시면 즉시 보안 직원에게 알려주시기 바랍니다."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "Ce message concerne : (Annonce 3)",
+   "stt": true,
+   "trans": "여러분의 안전과 원활한 여행을 위해, 공항 공공구역에 수하물을 방치하는 것은 엄격히 금지되어 있음을 알려드립니다. 버려진 물건을 보시면 즉시 보안 직원에게 알려주시기 바랍니다.",
+   "transcript": "Nous vous rappelons que pour votre sécurité et le bon déroulement de vos voyages, il est strictement interdit de laisser vos bagages sans surveillance dans les zones publiques de l'aéroport. Si vous apercevez un objet abandonné, merci de prévenir immédiatement un membre du personnel de sécurité.",
+   "uncertain": false
+  },
+  {
+   "answer": 3,
+   "audio": "assets/co/mock6/CO-6-08.mp3",
+   "expl": "유지보수 공사 때문에 열차 시간표 조정이 있을 거라는 안내예요. 지연 얘기는 없어요.",
+   "id": "CO-M6-08",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Les retards possibles liés aux travaux de maintenance.",
+    "L'entretien régulier des infrastructures de métro.",
+    "Les excuses pour les perturbations des transports en commun.",
+    "Les ajustements des horaires des trains en raison de travaux."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Veuillez prêter attention aux prochaines annonces concernant les ajustements de l'horaire des trains en raison des travaux de maintenance.",
+     "ko": "유지보수 공사로 인한 열차 시간표 조정에 관한 다음 안내 방송에 귀 기울여 주시기 바랍니다."
+    },
+    {
+     "fr": "Nous nous excusons pour tout inconvénient et vous remercions de votre compréhension et de votre patience.",
+     "ko": "불편을 드려 죄송하며, 이해와 인내에 감사드립니다."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "Ce message concerne : (Annonce 4)",
+   "stt": true,
+   "trans": "유지보수 공사로 인한 열차 시간표 조정에 관한 다음 안내 방송에 귀 기울여 주시기 바랍니다. 불편을 드려 죄송하며, 이해와 인내에 감사드립니다.",
+   "transcript": "Veuillez prêter attention aux prochaines annonces concernant les ajustements de l'horaire des trains en raison des travaux de maintenance. Nous nous excusons pour tout inconvénient et vous remercions de votre compréhension et de votre patience.",
+   "uncertain": false
+  },
+  {
+   "answer": 1,
+   "audio": "assets/co/mock6/CO-6-09.mp3",
+   "expl": "보낸 서류에서 명확히 해야 할 부분이 있어 전화한 거예요. 금요일 회의는 그 확인이 끝나고 할 일이에요.",
+   "id": "CO-M6-09",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요. 오디오 앞부분의 안내 낭독은 잘라 냈어요.",
+   "options": [
+    "Contester un contrat.",
+    "Demander des clarifications sur des documents.",
+    "Annuler la réunion de vendredi.",
+    "Transmettre un dossier urgent."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Bonjour, c'est Claire Béranger du service juridique de Novalex.",
+     "ko": "안녕하세요, Novalex 법무팀의 Claire Béranger입니다."
+    },
+    {
+     "fr": "Je souhaitais faire un point rapide sur les documents que vous avez transmis hier.",
+     "ko": "어제 보내 주신 문서들에 대해 빠르게 점검하고 싶었습니다."
+    },
+    {
+     "fr": "Certains éléments nécessitent clarification avant notre réunion prévue vendredi.",
+     "ko": "일부 사항은 금요일로 예정된 회의 전에 명확히 할 필요가 있습니다."
+    },
+    {
+     "fr": "Pourriez-vous me rappeler dès que possible ?",
+     "ko": "가능한 한 빨리 다시 전화 주시겠어요?"
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "La personne appelle pour... (Message 1)",
+   "stt": true,
+   "trans": "안녕하세요, Novalex 법무팀의 Claire Béranger입니다. 어제 보내 주신 문서들에 대해 빠르게 점검하고 싶었습니다. 일부 사항은 금요일로 예정된 회의 전에 명확히 할 필요가 있습니다. 가능한 한 빨리 다시 전화 주시겠어요?",
+   "transcript": "Bonjour, c'est Claire Béranger du service juridique de Novalex. Je souhaitais faire un point rapide sur les documents que vous avez transmis hier. Certains éléments nécessitent clarification avant notre réunion prévue vendredi. Pourriez-vous me rappeler dès que possible ?",
+   "uncertain": false
+  },
+  {
+   "answer": 2,
+   "audio": "assets/co/mock6/CO-6-10.mp3",
+   "expl": "잠자는(비활성) 포트폴리오를 적극적으로 재배치하는 방안을 검토하려는 전화예요. 현금으로 바꾼다는 얘기는 없어요.",
+   "id": "CO-M6-10",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Convertir un portefeuille inactif en cash.",
+    "Clôturer un produit d'épargne.",
+    "Redéployer un capital en gestion active.",
+    "Optimiser une fiscalité successorale."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Bonjour, je vous contacte pour reconsidérer une configuration patrimoniale en lien avec un portefeuille dormant, lequel pourrait être réaffecté selon une approche opportuniste, mais toujours dans le respect d'une logique de préservation du capital initial.",
+     "ko": "안녕하세요, 휴면 포트폴리오와 관련된 자산 구성을 재검토하고자 연락드립니다. 이 포트폴리오는 기회주의적 접근 방식으로 재배분될 수 있지만, 항상 초기 자본 보존이라는 원칙을 지키는 범위 내에서입니다."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "La personne appelle pour... (Message 2)",
+   "stt": true,
+   "trans": "안녕하세요, 휴면 포트폴리오와 관련된 자산 구성을 재검토하고자 연락드립니다. 이 포트폴리오는 기회주의적 접근 방식으로 재배분될 수 있지만, 항상 초기 자본 보존이라는 원칙을 지키는 범위 내에서입니다.",
+   "transcript": "Bonjour, je vous contacte pour reconsidérer une configuration patrimoniale en lien avec un portefeuille dormant, lequel pourrait être réaffecté selon une approche opportuniste, mais toujours dans le respect d'une logique de préservation du capital initial.",
+   "uncertain": false
+  },
+  {
+   "answer": 2,
+   "audio": "assets/co/mock6/CO-6-11.mp3",
+   "expl": "예상 현금흐름에서 차이가 나, 그 가정을 수정하자는 전화예요.",
+   "id": "CO-M6-11",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Vérifier un audit externe.",
+    "Revoir une stratégie d'investissement.",
+    "Réajuster un plan de trésorerie prévisionnel.",
+    "Réconcilier les données comptables historiques."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Bonjour, je me permets de revenir vers vous concernant les écarts constatés dans les flux de trésorerie prévisionnelles.",
+     "ko": "안녕하세요, 예상 현금 흐름에서 확인된 차이와 관련해 다시 연락드립니다."
+    },
+    {
+     "fr": "Une révision dynamique des hypothèses sous-jacentes serait peut-être à envisager avant la prochaine clôture intermédiaire.",
+     "ko": "다음 중간 결산 전에 기초 가정을 유연하게 재검토하는 것을 고려해야 할지도 모릅니다."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "La personne appelle pour... (Message 3)",
+   "stt": true,
+   "trans": "안녕하세요, 예상 현금 흐름에서 확인된 차이와 관련해 다시 연락드립니다. 다음 중간 결산 전에 기초 가정을 유연하게 재검토하는 것을 고려해야 할지도 모릅니다.",
+   "transcript": "Bonjour, je me permets de revenir vers vous concernant les écarts constatés dans les flux de trésorerie prévisionnelles. Une révision dynamique des hypothèses sous-jacentes serait peut-être à envisager avant la prochaine clôture intermédiaire.",
+   "uncertain": false
+  },
+  {
+   "answer": 1,
+   "audio": "assets/co/mock6/CO-6-12.mp3",
+   "expl": "잡혀 있던 면담을 앞당기자고 제안하는 전화예요.",
+   "id": "CO-M6-12",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Modifier la nature de l'entretien.",
+    "Avancer un rendez-vous initialement fixé.",
+    "Confirmer une date existante.",
+    "Proposer un entretien supplémentaire."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Bonjour Madame Mercier, ici Paul André du cabinet Mercure Associés.",
+     "ko": "안녕하세요, Mercier 님. Mercure Associés의 Paul André입니다."
+    },
+    {
+     "fr": "Suite à l'évolution du calendrier fiscal, nous vous proposons d'avancer notre entretien prévu initialement la semaine prochaine.",
+     "ko": "세무 일정 변경에 따라, 당초 다음 주로 예정되어 있던 면담을 앞당길 것을 제안드립니다."
+    },
+    {
+     "fr": "Merci de me faire part de vos disponibilités.",
+     "ko": "가능하신 시간을 알려 주시기 바랍니다."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "La personne appelle pour... (Message 4)",
+   "stt": true,
+   "trans": "안녕하세요, Mercier 님. Mercure Associés의 Paul André입니다. 세무 일정 변경에 따라, 당초 다음 주로 예정되어 있던 면담을 앞당길 것을 제안드립니다. 가능하신 시간을 알려 주시기 바랍니다.",
+   "transcript": "Bonjour Madame Mercier, ici Paul André du cabinet Mercure Associés. Suite à l'évolution du calendrier fiscal, nous vous proposons d'avancer notre entretien prévu initialement la semaine prochaine. Merci de me faire part de vos disponibilités.",
+   "uncertain": false
+  },
+  {
+   "answer": 1,
+   "audio": "assets/co/mock6/CO-6-13.mp3",
+   "expl": "프로젝트 요구 명세(카이에 데 샤르주)에 큰 조정이 생겼다고 알리는 전화예요.",
+   "id": "CO-M6-13",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Présenter un nouveau fournisseur.",
+    "Informer de changements dans un projet en cours.",
+    "Rejeter une proposition commerciale.",
+    "Préparer une réunion confidentielle."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Bonjour Madame Delmas, c'est Fabien de la société Vecto.",
+     "ko": "안녕하세요, Delmas 님. Vecto 사의 Fabien입니다."
+    },
+    {
+     "fr": "Le comité de pilotage a décidé d'apporter des ajustements importants au cahier des charges.",
+     "ko": "운영위원회가 사양서에 중요한 조정을 가하기로 결정했습니다."
+    },
+    {
+     "fr": "Avant validation finale, il est impératif que nous échangions ensemble.",
+     "ko": "최종 승인 전에 반드시 함께 논의해야 합니다."
+    },
+    {
+     "fr": "Merci de me recontacter rapidement.",
+     "ko": "빠른 시일 내에 다시 연락 주시기 바랍니다."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "La personne appelle pour... (Message 5)",
+   "stt": true,
+   "trans": "안녕하세요, Delmas 님. Vecto 사의 Fabien입니다. 운영위원회가 사양서에 중요한 조정을 가하기로 결정했습니다. 최종 승인 전에 반드시 함께 논의해야 합니다. 빠른 시일 내에 다시 연락 주시기 바랍니다.",
+   "transcript": "Bonjour Madame Delmas, c'est Fabien de la société Vecto. Le comité de pilotage a décidé d'apporter des ajustements importants au cahier des charges. Avant validation finale, il est impératif que nous échangions ensemble. Merci de me recontacter rapidement.",
+   "uncertain": false
+  },
+  {
+   "answer": 3,
+   "audio": "assets/co/mock6/CO-6-14.mp3",
+   "expl": "내일 회의가 9시로 앞당겨졌다고 알리는 전화예요. 새 시간을 제안하는 게 아니라 바뀐 시간을 통보해요.",
+   "id": "CO-M6-14",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Confirmer l'heure de la réunion.",
+    "Informer de changements dans un projet en cours.",
+    "Proposer un autre horaire pour la réunion.",
+    "Annoncer un changement d'heure pour la réunion."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Salut, c'est Jeanne.",
+     "ko": "안녕, 나 Jeanne이야."
+    },
+    {
+     "fr": "Je voulais te prévenir que la réunion de demain a été avancée à 9 heures.",
+     "ko": "내일 회의가 9시로 앞당겨졌다고 알려 주려고 했어."
+    },
+    {
+     "fr": "Si ça te pose un problème, fais-le-moi savoir, sinon on se voit là-bas.",
+     "ko": "문제가 있으면 알려 줘. 그렇지 않으면 거기서 보자."
+    },
+    {
+     "fr": "Merci et à bientôt.",
+     "ko": "고마워, 곧 보자."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "La personne appelle pour... (Message 6)",
+   "stt": true,
+   "trans": "안녕, 나 Jeanne이야. 내일 회의가 9시로 앞당겨졌다고 알려 주려고 했어. 문제가 있으면 알려 줘. 그렇지 않으면 거기서 보자. 고마워, 곧 보자.",
+   "transcript": "Salut, c'est Jeanne. Je voulais te prévenir que la réunion de demain a été avancée à 9 heures. Si ça te pose un problème, fais-le-moi savoir, sinon on se voit là-bas. Merci et à bientôt.",
+   "uncertain": false
+  },
+  {
+   "answer": 0,
+   "audio": "assets/co/mock6/CO-6-15.mp3",
+   "expl": "재정 안정이 평온한 삶의 필수 조건이라고 해요.",
+   "id": "CO-M6-15",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Oui, la stabilité financière assure une sécurité à long terme.",
+    "Cela dépend de la perspective de chacun.",
+    "Je n'ai pas d'avis."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "La stabilité financière est une condition sine qua non pour mener une vie sereine.",
+     "ko": "재정적 안정은 평온한 삶을 살기 위한 필수 조건이에요."
+    },
+    {
+     "fr": "Elle permet de se concentrer sur ses projets professionnels sans être constamment préoccupés par les contraintes matérielles.",
+     "ko": "재정적 안정이 있으면 물질적인 제약에 끊임없이 신경 쓰지 않고 자신의 직업적 계획에 집중할 수 있어요."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "« La stabilité financière est-elle plus importante que la réussite professionnelle ? » La personne interrogée...",
+   "stt": true,
+   "trans": "재정적 안정은 평온한 삶을 살기 위한 필수 조건이에요. 재정적 안정이 있으면 물질적인 제약에 끊임없이 신경 쓰지 않고 자신의 직업적 계획에 집중할 수 있어요.",
+   "transcript": "La stabilité financière est une condition sine qua non pour mener une vie sereine. Elle permet de se concentrer sur ses projets professionnels sans être constamment préoccupés par les contraintes matérielles.",
+   "uncertain": false
+  },
+  {
+   "answer": 0,
+   "audio": "assets/co/mock6/CO-6-16.mp3",
+   "expl": "이 사람도 재정 안정이 모든 직업 프로젝트를 받치는 필수 기둥이라고 해요.",
+   "id": "CO-M6-16",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Oui, la stabilité financière assure une sécurité à long terme.",
+    "Cela dépend de la perspective de chacun.",
+    "Je n'ai pas d'avis."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "La réussite professionnelle, bien qu'elle soit source de satisfaction personnelle, nécessite un certain équilibre.",
+     "ko": "직업적 성공은 개인적인 만족의 원천이긴 하지만, 어느 정도의 균형이 필요해요."
+    },
+    {
+     "fr": "Pour moi, la stabilité financière est un pilier essentiel qui soutient tout projet professionnel à long terme.",
+     "ko": "저에게 재정적 안정은 모든 장기적인 직업 계획을 뒷받침하는 필수적인 기둥이에요."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "« La stabilité financière est-elle plus importante que la réussite professionnelle ? » La personne interrogée...",
+   "stt": true,
+   "trans": "직업적 성공은 개인적인 만족의 원천이긴 하지만, 어느 정도의 균형이 필요해요. 저에게 재정적 안정은 모든 장기적인 직업 계획을 뒷받침하는 필수적인 기둥이에요.",
+   "transcript": "La réussite professionnelle, bien qu'elle soit source de satisfaction personnelle, nécessite un certain équilibre. Pour moi, la stabilité financière est un pilier essentiel qui soutient tout projet professionnel à long terme.",
+   "uncertain": false
+  },
+  {
+   "answer": 1,
+   "audio": "assets/co/mock6/CO-6-17.mp3",
+   "expl": "각자의 우선순위에 따라 다르다고 해요.",
+   "id": "CO-M6-17",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Oui, la stabilité financière assure une sécurité à long terme.",
+    "Cela dépend de la perspective de chacun.",
+    "Je n'ai pas d'avis."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Cela dépend largement des priorités individuelles et des critères personnels que chacun associe à la réussite ou à la stabilité dans sa vie.",
+     "ko": "그것은 각자 삶에서 성공이나 안정과 연결 짓는 개인의 우선순위와 개인적인 기준에 크게 달려 있어요."
+    },
+    {
+     "fr": "Chaque personne peut avoir une perception différente de ce qui constitue un équilibre entre ces deux aspects.",
+     "ko": "사람마다 이 두 측면 사이의 균형이 무엇인지에 대한 인식이 다를 수 있어요."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "« La stabilité financière est-elle plus importante que la réussite professionnelle ? » La personne interrogée...",
+   "stt": true,
+   "trans": "그것은 각자 삶에서 성공이나 안정과 연결 짓는 개인의 우선순위와 개인적인 기준에 크게 달려 있어요. 사람마다 이 두 측면 사이의 균형이 무엇인지에 대한 인식이 다를 수 있어요.",
+   "transcript": "Cela dépend largement des priorités individuelles et des critères personnels que chacun associe à la réussite ou à la stabilité dans sa vie. Chaque personne peut avoir une perception différente de ce qui constitue un équilibre entre ces deux aspects.",
+   "uncertain": false
+  },
+  {
+   "answer": 0,
+   "audio": "assets/co/mock6/CO-6-18.mp3",
+   "expl": "기회가 있을 때마다 박물관 산책을 즐긴다고 해요.",
+   "id": "CO-M6-18",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Oui, aussi souvent que possible.",
+    "Occasionnellement, selon les expositions.",
+    "Rarement, cela ne m'attire pas vraiment."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "J'éprouve un grand plaisir à flâner dans les musées, c'est un moment d'élévation intellectuelle et de contemplation artistique que je privilégie dès que l'occasion se présente.",
+     "ko": "저는 박물관을 거니는 것에서 큰 즐거움을 느껴요. 기회가 닿을 때마다 아끼는, 지적인 고양과 예술적 감상의 시간이에요."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "« Fréquentez-vous régulièrement les musées ou expositions culturelles ? » La personne interrogée...",
+   "stt": true,
+   "trans": "저는 박물관을 거니는 것에서 큰 즐거움을 느껴요. 기회가 닿을 때마다 아끼는, 지적인 고양과 예술적 감상의 시간이에요.",
+   "transcript": "J'éprouve un grand plaisir à flâner dans les musées, c'est un moment d'élévation intellectuelle et de contemplation artistique que je privilégie dès que l'occasion se présente.",
+   "uncertain": false
+  },
+  {
+   "answer": 1,
+   "audio": "assets/co/mock6/CO-6-19.mp3",
+   "expl": "흥미로운 전시가 있거나 친구가 가자고 할 때 가끔 간다고 해요.",
+   "id": "CO-M6-19",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Oui, aussi souvent que possible.",
+    "Occasionnellement, selon les expositions.",
+    "Rarement, cela ne m'attire pas vraiment."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "Si une exposition me semble intéressante, ou si un ami me propose une visite, je me laisse volontiers tenter, mais ce n'est pas une habitude ancrée.",
+     "ko": "전시가 흥미로워 보이거나 친구가 관람을 제안하면 기꺼이 따라나서지만, 몸에 밴 습관은 아니에요."
+    },
+    {
+     "fr": "J'apprécie de découvrir ce qui m'entoure quand l'occasion se présente, sans pour autant que cela fasse partie de mes habitudes régulières.",
+     "ko": "기회가 되면 주변의 새로운 것을 발견하는 걸 좋아하지만, 그렇다고 규칙적인 습관의 일부는 아니에요."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "« Fréquentez-vous régulièrement les musées ou expositions culturelles ? » La personne interrogée...",
+   "stt": true,
+   "trans": "전시가 흥미로워 보이거나 친구가 관람을 제안하면 기꺼이 따라나서지만, 몸에 밴 습관은 아니에요. 기회가 되면 주변의 새로운 것을 발견하는 걸 좋아하지만, 그렇다고 규칙적인 습관의 일부는 아니에요.",
+   "transcript": "Si une exposition me semble intéressante, ou si un ami me propose une visite, je me laisse volontiers tenter, mais ce n'est pas une habitude ancrée. J'apprécie de découvrir ce qui m'entoure quand l'occasion se présente, sans pour autant que cela fasse partie de mes habitudes régulières.",
+   "uncertain": false
+  },
+  {
+   "answer": 2,
+   "audio": "assets/co/mock6/CO-6-20.mp3",
+   "expl": "작품 앞에 멈춰 서서 보는 게 전혀 매력적이지 않다고 해요.",
+   "id": "CO-M6-20",
+   "image": "",
+   "note": "대본은 음성 전사(STT)로 만들었고, 정답은 전사를 근거로 도출했어요.",
+   "options": [
+    "Oui, aussi souvent que possible.",
+    "Occasionnellement, selon les expositions.",
+    "Rarement, cela ne m'attire pas vraiment."
+   ],
+   "scored": true,
+   "sentences": [
+    {
+     "fr": "L'idée de rester figée devant des objets ou des œuvres, comme dans un cadre immobile, ne m'a jamais vraiment captivée.",
+     "ko": "움직이지 않는 틀 안에 있는 것처럼 물건이나 작품 앞에 멈춰 서 있는다는 생각은 한 번도 정말로 저를 사로잡은 적이 없어요."
+    },
+    {
+     "fr": "J'ai toujours trouvé que l'expérience prenait tout son sens lorsqu'elle est vécue pleinement, en mouvement et non observée à travers un filtre.",
+     "ko": "저는 늘 경험이란 온전히, 움직임 속에서 직접 겪을 때 비로소 온전한 의미를 갖는다고 생각해 왔어요. 무언가를 거쳐 관찰할 때가 아니라요."
+    }
+   ],
+   "set": "모의고사 CO-6",
+   "stem": "« Fréquentez-vous régulièrement les musées ou expositions culturelles ? » La personne interrogée...",
+   "stt": true,
+   "trans": "움직이지 않는 틀 안에 있는 것처럼 물건이나 작품 앞에 멈춰 서 있는다는 생각은 한 번도 정말로 저를 사로잡은 적이 없어요. 저는 늘 경험이란 온전히, 움직임 속에서 직접 겪을 때 비로소 온전한 의미를 갖는다고 생각해 왔어요. 무언가를 거쳐 관찰할 때가 아니라요.",
+   "transcript": "L'idée de rester figée devant des objets ou des œuvres, comme dans un cadre immobile, ne m'a jamais vraiment captivée. J'ai toujours trouvé que l'expérience prenait tout son sens lorsqu'elle est vécue pleinement, en mouvement et non observée à travers un filtre.",
+   "uncertain": false
   }
  ],
  "vocab": [
