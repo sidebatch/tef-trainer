@@ -130,6 +130,7 @@ img.doc-img,img.poster{max-width:100%;border-radius:12px;border:1px solid var(--
 .badge.bad{background:var(--red-tint);color:var(--red);font-weight:600}
 .badge.mid{background:var(--gold-bg);color:var(--dim)}
 .badge.todo{background:transparent;border:1px solid var(--border);color:var(--dim)}
+.badge.newb{background:var(--accent);color:var(--accent-text);font-weight:700}
 .badge.last{background:var(--accent);color:var(--accent-text);font-weight:700}
 .badge.next{background:var(--surface);border:1px solid var(--accent);color:var(--accent);font-weight:600}
 .badges{display:inline-flex;flex-wrap:wrap;gap:4px;flex-shrink:0}

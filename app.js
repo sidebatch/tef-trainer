@@ -11,6 +11,8 @@ const CO_MOCK = ['모의고사 CO 2-A','모의고사 CO-B 세트 1','모의고�
 const CO_A2 = ['CO-A 세트 2 (미채점 연습)'];
 const COB_SETS = ['모의고사 CO-B 세트 1','모의고사 CO-B 세트 2','모의고사 CO-B 세트 3','모의고사 CO-B 세트 4','모의고사 CO-B 세트 5'];
 const COC_SETS = ['모의고사 CO-C 세트 1','모의고사 CO-C 세트 3','모의고사 CO-C 세트 4','모의고사 CO-C 세트 5','모의고사 CO-D 세트 1','모의고사 CO-D 세트 2','모의고사 CO-D 세트 3','모의고사 CO-D 세트 4','모의고사 CO-D 세트 5','모의고사 CO-6'];
+const NEW_SETS = ['모의고사 CO-6'];
+function newBadge(set, p) { return (NEW_SETS.indexOf(set) >= 0 && !(p.total > 0 && p.done >= p.total)) ? ' <span class="badge newb">NEW</span>' : ''; }
 
 let DATA = null;
 let state = loadState();
@@ -370,7 +372,7 @@ function viewHome() {
     const complete = p.total > 0 && p.done >= p.total;
     h += '<button class="listrow" data-goset="듣기|' + esc(s) + '">' +
       '<span class="dot' + (complete ? ' done' : '') + '">' + (complete ? '✓' : '·') + '</span>' +
-      '<span class="main"><span class="t" style="font-weight:600">' + esc(s) + '</span>' +
+      '<span class="main"><span class="t" style="font-weight:600">' + esc(s) + newBadge(s, p) + '</span>' +
       '<span class="s">' + p.done + '/' + p.total + ' 완료 · 채점</span></span>' +
       '<span class="chev" aria-hidden="true">›</span></button>';
   });
@@ -382,7 +384,7 @@ function viewHome() {
     const complete = p.total > 0 && p.done >= p.total;
     h += '<button class="listrow" data-goset="듣기|' + esc(s) + '">' +
       '<span class="dot' + (complete ? ' done' : '') + '">' + (complete ? '✓' : '·') + '</span>' +
-      '<span class="main"><span class="t" style="font-weight:600">' + esc(s) + '</span>' +
+      '<span class="main"><span class="t" style="font-weight:600">' + esc(s) + newBadge(s, p) + '</span>' +
       '<span class="s">' + p.done + '/' + p.total + ' 완료 · 채점</span></span>' +
       '<span class="chev" aria-hidden="true">›</span></button>';
     if (idx === 0) {
@@ -401,7 +403,7 @@ function viewHome() {
   h += '<section class="card"><h3 class="sec-title" style="font-size:16px;font-weight:600;margin:0 0 8px">공부 달력</h3>' +
     '<p class="small dim" style="line-height:1.65;margin-bottom:12px">날마다 실제로 공부한 기록(문항 수 · 단어 수)을 확인해요.</p>' +
     '<button class="btn" data-go="home|calendar">공부 달력 열기</button></section>';
-  h += '<p class="fineprint">진도는 이 브라우저 · 이 기기에만 저장돼요. 다른 기기와는 이어지지 않아요. (버전 45)</p>';
+  h += '<p class="fineprint">진도는 이 브라우저 · 이 기기에만 저장돼요. 다른 기기와는 이어지지 않아요. (버전 46)</p>';
   h += '</div>';
   return h;
 }
@@ -442,7 +444,7 @@ function setRowHtml(mod, set) {
   const complete = p.total > 0 && p.done >= p.total;
   return '<button class="listrow" data-setlist="' + esc(mod) + '|' + esc(set) + '">' +
     '<span class="dot' + (complete ? ' done' : '') + '">' + (complete ? '✓' : '·') + '</span>' +
-    '<span class="main"><span class="t">' + esc(set) + '</span>' +
+    '<span class="main"><span class="t">' + esc(set) + newBadge(set, p) + '</span>' +
     '<span class="s">' + p.done + '/' + p.total + ' 문항</span></span>' +
     '<span class="chev" aria-hidden="true">›</span></button>';
 }
