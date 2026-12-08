@@ -403,7 +403,7 @@ function viewHome() {
   h += '<section class="card"><h3 class="sec-title" style="font-size:16px;font-weight:600;margin:0 0 8px">공부 달력</h3>' +
     '<p class="small dim" style="line-height:1.65;margin-bottom:12px">날마다 실제로 공부한 기록(문항 수 · 단어 수)을 확인해요.</p>' +
     '<button class="btn" data-go="home|calendar">공부 달력 열기</button></section>';
-  h += '<p class="fineprint">진도는 이 브라우저 · 이 기기에만 저장돼요. 다른 기기와는 이어지지 않아요. (버전 48)</p>';
+  h += '<p class="fineprint">진도는 이 브라우저 · 이 기기에만 저장돼요. 다른 기기와는 이어지지 않아요. (버전 49)</p>';
   h += '</div>';
   return h;
 }
@@ -1001,6 +1001,24 @@ function viewCoItem(item) {
 }
 function deepHtml(item, pairs, deep) {
   let h = '<div class="deep-box"><p><b>상황</b> · ' + esc(deep.ctx) + '</p><p><b>왜 이 답인지</b> · ' + esc(deep.key) + '</p></div>';
+  if (deep.o && deep.o.length) {
+    h += '<h4 class="deep-sub">보기 뜯어 보기</h4>';
+    deep.o.forEach((o, i) => {
+      const ok = i === item.answer;
+      h += '<div class="deep-sent"><p class="deep-opthead"><span class="deep-letter' + (ok ? ' ok' : '') + '">' + 'ABCD'[i] + '</span>' + (ok ? '<span class="deep-ok">정답</span>' : '') + '</p>';
+      if (o.c && o.c.length) {
+        h += '<p class="chunk-sent">' + o.c.map((pair) => '<span class="chunk-unit" data-speak="' + esc(pair[0]) + '" role="button" title="눌러서 이 조각 듣기"><span class="chunk-fr">' + esc(pair[0]) + '</span><span class="chunk-ko">' + esc(pair[1]) + '</span></span>').join('') + '</p>';
+      } else {
+        h += '<p class="fr">' + esc(item.options[i]) + '</p>';
+      }
+      const oko = (DATA.optionKo[item.id] || [])[i];
+      if (oko) h += '<p class="deep-ko">' + esc(oko) + '</p>';
+      if (o.w && o.w.length) h += '<p class="deep-words"><span class="dtag">단어</span> ' + o.w.map((pr) => '<b class="dw">' + esc(pr[0]) + '</b> ' + esc(pr[1])).join(' · ') + '</p>';
+      if (o.p) h += '<p class="deep-point"><span class="dtag p">포인트</span> ' + esc(o.p) + '</p>';
+      h += '</div>';
+    });
+    h += '<h4 class="deep-sub">대본 뜯어 보기</h4>';
+  }
   pairs.forEach((p, idx) => {
     const fr = item.stt ? p.fr : p[0];
     const ko = item.stt ? p.ko : p[1];

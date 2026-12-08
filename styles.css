@@ -431,3 +431,8 @@ input[data-blank-input]{flex:1;min-width:0;width:auto}
 .deep-words{font-size:12.5px;margin:0 0 3px;line-height:1.6}
 .deep-words .dw{color:var(--deep-word)}
 .deep-point{font-size:12.5px;color:var(--deep-point);margin:0;line-height:1.6}
+.deep-sub{font-size:14px;font-weight:700;margin:14px 0 2px}
+.deep-opthead{margin:0 0 3px}
+.deep-letter{display:inline-block;min-width:22px;text-align:center;font-weight:800;font-size:12.5px;background:var(--deep-tag);color:var(--deep-tag-tx);border-radius:6px;padding:1px 6px;margin-right:6px}
+.deep-letter.ok{background:#1d7a35;color:#fff}
+.deep-ok{font-size:11.5px;font-weight:700;color:var(--sage)}
