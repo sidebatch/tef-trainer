@@ -403,7 +403,7 @@ function viewHome() {
   h += '<section class="card"><h3 class="sec-title" style="font-size:16px;font-weight:600;margin:0 0 8px">공부 달력</h3>' +
     '<p class="small dim" style="line-height:1.65;margin-bottom:12px">날마다 실제로 공부한 기록(문항 수 · 단어 수)을 확인해요.</p>' +
     '<button class="btn" data-go="home|calendar">공부 달력 열기</button></section>';
-  h += '<p class="fineprint">진도는 이 브라우저 · 이 기기에만 저장돼요. 다른 기기와는 이어지지 않아요. (버전 46)</p>';
+  h += '<p class="fineprint">진도는 이 브라우저 · 이 기기에만 저장돼요. 다른 기기와는 이어지지 않아요. (버전 47)</p>';
   h += '</div>';
   return h;
 }
@@ -999,6 +999,25 @@ function viewCoItem(item) {
   h += '</div>';
   return h;
 }
+function deepHtml(item, pairs, deep) {
+  let h = '<div class="deep-box"><p><b>상황</b> · ' + esc(deep.ctx) + '</p><p><b>왜 이 답인지</b> · ' + esc(deep.key) + '</p></div>';
+  pairs.forEach((p, idx) => {
+    const fr = item.stt ? p.fr : p[0];
+    const ko = item.stt ? p.ko : p[1];
+    const d = deep.s[idx] || {};
+    h += '<div class="deep-sent">';
+    if (d.c && d.c.length) {
+      h += '<p class="chunk-sent">' + d.c.map((pair) => '<span class="chunk-unit" data-speak="' + esc(pair[0]) + '" role="button" title="눌러서 이 조각 듣기"><span class="chunk-fr">' + esc(pair[0]) + '</span><span class="chunk-ko">' + esc(pair[1]) + '</span></span>').join('') + '</p>';
+    } else {
+      h += '<p class="fr">' + esc(fr) + '</p>';
+    }
+    h += '<p class="sent-ko"><b>해석 · </b>' + esc(ko) + '</p>';
+    if (d.w && d.w.length) h += '<p class="deep-words"><b>단어</b> · ' + d.w.map((pr) => '<b>' + esc(pr[0]) + '</b> ' + esc(pr[1])).join(' · ') + '</p>';
+    if (d.p) h += '<p class="deep-point"><b>포인트</b> · ' + esc(d.p) + '</p>';
+    h += '</div>';
+  });
+  return h;
+}
 function transcriptReviewHtml(item) {
   const pairs = transcriptPairs(item);
   if (!pairs && !item.transcript) return '';
@@ -1006,6 +1025,10 @@ function transcriptReviewHtml(item) {
   if (item.stt) h += '<p><span class="badge">음성인식 대본</span></p>';
   if (pairs) {
     h += '<p class="xs dim" style="margin-bottom:8px">문장을 누르면 그 문장의 해석이 펼쳐져요.</p>' + sentencesHtml(item, pairs, item.stt ? 'stt' : 'co');
+    const deep = (DATA.deep || {})[item.id];
+    if (deep) {
+      h += '<details data-dkey="' + esc(item.id) + ':deep"' + (ui.detailsOpen[item.id + ':deep'] ? ' open' : '') + '><summary>문장 해부 — 한 문장씩 뜯어 보기</summary>' + deepHtml(item, pairs, deep) + '</details>';
+    }
     // dictation
     h += '<details data-dkey="' + esc(item.id) + ':dict"' + (ui.detailsOpen[item.id + ':dict'] ? ' open' : '') + '><summary>딕테이션 — 듣고 받아쓰기</summary>';
     pairs.forEach((p, idx) => {
@@ -1523,7 +1546,7 @@ function findWordKr(fr) {
 
 /* ================= boot ================= */
 async function boot() {
-  const files = { ce: 'data/ce.json', co: 'data/co.json', ee: 'data/ee.json', eo: 'data/eo.json', refs: 'data/refs.json', optionKo: 'data/option_ko.json', sentKo: 'data/sent_ko.json', chunks: 'data/chunks.json', tts: 'data/tts.json', reading: 'data/reading.json', lesson: 'data/lesson.json' };
+  const files = { ce: 'data/ce.json', co: 'data/co.json', ee: 'data/ee.json', eo: 'data/eo.json', refs: 'data/refs.json', optionKo: 'data/option_ko.json', sentKo: 'data/sent_ko.json', chunks: 'data/chunks.json', tts: 'data/tts.json', reading: 'data/reading.json', lesson: 'data/lesson.json', deep: 'data/deep.json' };
   const entries = await Promise.all(Object.entries(files).map(async ([k, path]) => {
     const r = await fetch(path);
     if (!r.ok) throw new Error(path + ' ' + r.status);

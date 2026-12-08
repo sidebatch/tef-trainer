@@ -416,3 +416,11 @@ input[data-blank-input]{flex:1;min-width:0;width:auto}
 [data-ced-swipe]{touch-action:pan-y}
 .ced-dot{min-width:34px}
 .ced-dot.on{font-weight:800;text-decoration:underline}
+
+/* CO 문장 해부 (deep.json) */
+.deep-box{background:#f7f4ec;border:1px solid #e5ddc8;border-radius:8px;padding:8px 11px;margin:10px 0}
+.deep-box p{margin:2px 0;font-size:13px;line-height:1.55}
+.deep-sent{border-bottom:1px dashed #ddd6c4;padding:9px 0}
+.deep-sent .chunk-sent{margin-bottom:4px}
+.deep-words{font-size:12.5px;margin:4px 0 2px;line-height:1.55}
+.deep-point{font-size:12.5px;color:var(--why);margin:0;line-height:1.55}
