@@ -403,7 +403,7 @@ function viewHome() {
   h += '<section class="card"><h3 class="sec-title" style="font-size:16px;font-weight:600;margin:0 0 8px">공부 달력</h3>' +
     '<p class="small dim" style="line-height:1.65;margin-bottom:12px">날마다 실제로 공부한 기록(문항 수 · 단어 수)을 확인해요.</p>' +
     '<button class="btn" data-go="home|calendar">공부 달력 열기</button></section>';
-  h += '<p class="fineprint">진도는 이 브라우저 · 이 기기에만 저장돼요. 다른 기기와는 이어지지 않아요. (버전 47)</p>';
+  h += '<p class="fineprint">진도는 이 브라우저 · 이 기기에만 저장돼요. 다른 기기와는 이어지지 않아요. (버전 48)</p>';
   h += '</div>';
   return h;
 }
@@ -1011,9 +1011,9 @@ function deepHtml(item, pairs, deep) {
     } else {
       h += '<p class="fr">' + esc(fr) + '</p>';
     }
-    h += '<p class="sent-ko"><b>해석 · </b>' + esc(ko) + '</p>';
-    if (d.w && d.w.length) h += '<p class="deep-words"><b>단어</b> · ' + d.w.map((pr) => '<b>' + esc(pr[0]) + '</b> ' + esc(pr[1])).join(' · ') + '</p>';
-    if (d.p) h += '<p class="deep-point"><b>포인트</b> · ' + esc(d.p) + '</p>';
+    h += '<p class="deep-ko">' + esc(ko) + '</p>';
+    if (d.w && d.w.length) h += '<p class="deep-words"><span class="dtag">단어</span> ' + d.w.map((pr) => '<b class="dw">' + esc(pr[0]) + '</b> ' + esc(pr[1])).join(' · ') + '</p>';
+    if (d.p) h += '<p class="deep-point"><span class="dtag p">포인트</span> ' + esc(d.p) + '</p>';
     h += '</div>';
   });
   return h;
